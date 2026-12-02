@@ -43,6 +43,7 @@ set(WINGMAN_SOURCES
   src/ReplayBuffer.cpp
   src/DQNAgent.cpp
   src/Trainer.cpp
+  src/WingMan.cpp
 )
 
 add_library(wingman STATIC ${WINGMAN_SOURCES})
@@ -71,5 +72,6 @@ if(WINGMAN_BUILD_TESTS)
   wingman_add_test(test_tensor)   # Step 1 smoke test
   wingman_add_test(test_network)  # Step 2
   wingman_add_test(test_rl_loop)  # Step 3
+  wingman_add_test(test_wingman)  # WingMan::decide interface
   wingman_add_test(main)          # realtime/latency benchmark (Step 3+)
 endif()
