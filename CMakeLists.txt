@@ -40,6 +40,9 @@ set(WINGMAN_SOURCES
   src/Network.cpp
   src/Optimizer.cpp
   src/Serialization.cpp
+  src/ReplayBuffer.cpp
+  src/DQNAgent.cpp
+  src/Trainer.cpp
 )
 
 add_library(wingman STATIC ${WINGMAN_SOURCES})
