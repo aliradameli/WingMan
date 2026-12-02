@@ -36,6 +36,10 @@ endif()
 set(WINGMAN_SOURCES
   src/Tensor.cpp
   src/Activation.cpp
+  src/Layer.cpp
+  src/Network.cpp
+  src/Optimizer.cpp
+  src/Serialization.cpp
 )
 
 add_library(wingman STATIC ${WINGMAN_SOURCES})
